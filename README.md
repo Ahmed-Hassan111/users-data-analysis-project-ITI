@@ -104,14 +104,17 @@ This indicates no strong linear relationship between age and height or weight in
 The project includes:
 
 Age distribution histogram
+<img width="640" height="480" alt="Figure_1" src="https://github.com/user-attachments/assets/8560f95f-8d72-4e68-a0b1-db84fedeb5bf" />
 
 Average age by gender (bar chart)
-
-Gender count plot
+<img width="640" height="480" alt="Figure_2" src="https://github.com/user-attachments/assets/b3bb6a50-28e9-4f71-a62f-54ae6cc6ef84" />
 
 Top 10 cities (bar chart)
+<img width="1000" height="600" alt="Figure_3" src="https://github.com/user-attachments/assets/fef3e29b-7232-48fb-bb68-1b827da4a055" />
 
 Height vs Weight comparison
+<img width="640" height="480" alt="Figure_4" src="https://github.com/user-attachments/assets/0678c923-ae55-42d4-900e-6dc1bcef5709" />
+<img width="1200" height="500" alt="Figure_5" src="https://github.com/user-attachments/assets/7541f75c-493a-43c4-93c6-81e5348949cb" />
 
 Regression plots for:
 
